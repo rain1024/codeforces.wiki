@@ -1,6 +1,6 @@
 Sử dụng scanf và cin đối với các bài toán yêu cầu đọc nhiều dữ liệu (10^5) có thể đưa đến sự khác biệt rất lớn. 
 
-Kết quả giữa 2 submission trong problem 227B
+Kết quả giữa 2 submission trong problem [227B](http://codeforces.com/contest/227/problem/B)
 
 | Submission | Time  |
 |------------|-------|
